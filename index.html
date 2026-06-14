@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fridge Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <header class="app-header">
+            <div class="logo-icon">🍳</div>
+            <h1>Fridge Chef</h1>
+            <p>What are we cooking today?</p>
+        </header>
+
+        <div class="search-sticky-bar">
+            <div class="input-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="ingredient-input" placeholder="e.g. eggs, tomato, cheese...">
+            </div>
+            <button id="search-btn">Search</button>
+        </div>
+
+        <main class="content-scroll-area">
+            <div id="recipes-grid" class="recipes-list"></div>
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
